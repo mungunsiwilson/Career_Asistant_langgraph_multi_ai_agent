@@ -1,3 +1,10 @@
 langgraph
 langchain
 python-dotenv
+langchain-groq
+langchain_community
+ddgs
+ipywidgets
+langchain-core
+pandas
+langchain_openai
