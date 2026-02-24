@@ -8,3 +8,4 @@ ipywidgets
 langchain-core
 pandas
 langchain_openai
+langchain_tavily
